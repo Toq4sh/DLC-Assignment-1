@@ -1,0 +1,9 @@
+.venv/
+.env*
+.idea/
+.vscode/
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*.parquet
