@@ -2,6 +2,8 @@
 
 **Deep Learning in Cybersecurity · Assignment 1 · Astana IT University**
 
+**[Read the full report (PDF, 16 pages)](DLC_Assignment1_Detailed_Report.pdf)** · [Download PDF](https://raw.githubusercontent.com/Toq4sh/DLC-Assignment-1/main/DLC_Assignment1_Detailed_Report.pdf)
+
 [Open the executed notebook](Assignment1_DLC.ipynb) · [Download the HTML report](https://raw.githubusercontent.com/Toq4sh/DLC-Assignment-1/main/DLC_Report.html) · [Reproduce the analysis](#reproduce-the-analysis)
 
 Can a model trained through Wednesday detect Friday's attacks? Logistic regression reached **0.8924 average precision** on the Friday sample, yet missed every attack in the high-rate subset at its Thursday cutoff.
